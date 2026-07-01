@@ -1,0 +1,69 @@
+[
+  {
+    "first_name": "Bob",
+    "last_name": "Jones",
+    "email_address": "bob.jones@example.com",
+    "phone_no": "+1 212-555-0144",
+    "location": {
+      "city": "New York City",
+      "state": "NY",
+      "country_code": "USA"
+    },
+    "social_profiles": {
+      "linkedin": "https://linkedin.com/in/bobjones",
+      "github": "https://github.com/bobjones"
+    },
+    "tagline": "Engineering Leader and Distributed Systems Architect",
+    "work_history": [
+      {
+        "employer": "Meta",
+        "role": "Engineering Manager",
+        "start_date": "2022-03",
+        "end_date": "Present",
+        "details": "Managing infrastructure engineering team. Scaling distributed services."
+      },
+      {
+        "employer": "Amazon",
+        "role": "Senior Software Engineer",
+        "start_date": "2018-06",
+        "end_date": "2022-02",
+        "details": "Designed and implemented AWS DynamoDB backend components."
+      }
+    ],
+    "education_history": [
+      {
+        "school": "Cornell University",
+        "degree": "M.S.",
+        "field_of_study": "Computer Science",
+        "grad_year": 2018
+      }
+    ],
+    "skills_list": [
+      "Go",
+      "Distributed Systems",
+      "AWS",
+      "GCP",
+      "Kubernetes",
+      "Docker"
+    ]
+  },
+  {
+    "first_name": "Dan",
+    "last_name": "Miller",
+    "email_address": "dan.miller@example.com",
+    "telephone": "3125559876",
+    "city": "Chicago",
+    "country": "US",
+    "title": "Machine Learning Engineer",
+    "jobs": [
+      {
+        "company": "OpenAI",
+        "role": "Research Scientist",
+        "start": "2023-01",
+        "end": "Present",
+        "summary": "Training large multimodal foundation models."
+      }
+    ],
+    "skills": "Python, PyTorch, Machine Learning, NLP, Git"
+  }
+]

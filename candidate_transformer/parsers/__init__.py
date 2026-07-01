@@ -1,0 +1,5 @@
+from candidate_transformer.parsers.base import BaseParser
+from candidate_transformer.parsers.csv_parser import CsvParser
+from candidate_transformer.parsers.json_parser import JsonParser
+from candidate_transformer.parsers.text_parser import TextParser
+from candidate_transformer.parsers.github_parser import GitHubParser

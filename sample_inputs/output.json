@@ -1,0 +1,620 @@
+[
+  {
+    "name": "Alice Smith",
+    "contact_emails": [
+      "alice.smith@example.com"
+    ],
+    "contact_phones": [
+      "+14155550199"
+    ],
+    "skills_list": [
+      {
+        "name": "Python",
+        "confidence": 0.98,
+        "sources": [
+          "recruiter_export.csv",
+          "recruiter_notes.txt"
+        ]
+      },
+      {
+        "name": "React",
+        "confidence": 0.98,
+        "sources": [
+          "recruiter_export.csv",
+          "recruiter_notes.txt"
+        ]
+      },
+      {
+        "name": "TypeScript",
+        "confidence": 0.98,
+        "sources": [
+          "recruiter_export.csv",
+          "recruiter_notes.txt"
+        ]
+      },
+      {
+        "name": "Docker",
+        "confidence": 0.98,
+        "sources": [
+          "recruiter_export.csv",
+          "recruiter_notes.txt"
+        ]
+      },
+      {
+        "name": "Kubernetes",
+        "confidence": 0.65,
+        "sources": [
+          "recruiter_notes.txt"
+        ]
+      },
+      {
+        "name": "GCP",
+        "confidence": 0.65,
+        "sources": [
+          "recruiter_notes.txt"
+        ]
+      },
+      {
+        "name": "Git",
+        "confidence": 0.65,
+        "sources": [
+          "recruiter_notes.txt"
+        ]
+      }
+    ],
+    "work_history": [
+      {
+        "company": "Google",
+        "title": "Senior Software Engineer",
+        "start": null,
+        "end": null,
+        "summary": "Recorded as current role in Recruiter export."
+      }
+    ],
+    "education_history": [],
+    "location": {
+      "city": "San Francisco",
+      "region": "California",
+      "country": "US"
+    },
+    "social_links": {
+      "linkedin": "https://linkedin.com/in/alicesmith",
+      "github": "https://github.com/alicesmith",
+      "portfolio": null,
+      "other": []
+    },
+    "tagline": "Senior Software Engineer at Google",
+    "total_years_exp": 0.0,
+    "candidate_id": "36515c6c-e6af-5bba-a07c-9c40a7c069bc",
+    "provenance": [
+      {
+        "field": "location",
+        "source": "recruiter_export.csv",
+        "method": "csv_column_mapping"
+      },
+      {
+        "field": "full_name",
+        "source": "recruiter_export.csv",
+        "method": "csv_column_mapping"
+      },
+      {
+        "field": "emails",
+        "source": "recruiter_export.csv",
+        "method": "csv_column_mapping"
+      },
+      {
+        "field": "phones",
+        "source": "recruiter_export.csv",
+        "method": "csv_column_mapping"
+      },
+      {
+        "field": "headline",
+        "source": "recruiter_export.csv",
+        "method": "csv_column_mapping"
+      },
+      {
+        "field": "links",
+        "source": "recruiter_export.csv",
+        "method": "csv_column_mapping"
+      },
+      {
+        "field": "experience",
+        "source": "recruiter_export.csv",
+        "method": "csv_column_mapping"
+      },
+      {
+        "field": "skills",
+        "source": "recruiter_export.csv",
+        "method": "csv_column_mapping"
+      },
+      {
+        "field": "full_name",
+        "source": "recruiter_notes.txt",
+        "method": "text_extraction (label_matching)"
+      },
+      {
+        "field": "emails",
+        "source": "recruiter_notes.txt",
+        "method": "regex_extraction"
+      },
+      {
+        "field": "phones",
+        "source": "recruiter_notes.txt",
+        "method": "regex_extraction"
+      },
+      {
+        "field": "links",
+        "source": "recruiter_notes.txt",
+        "method": "regex_extraction"
+      },
+      {
+        "field": "skills",
+        "source": "recruiter_notes.txt",
+        "method": "keyword_matching_heuristics"
+      }
+    ],
+    "overall_confidence": 0.94
+  },
+  {
+    "name": "Bob Jones",
+    "contact_emails": [
+      "bob.jones@example.com"
+    ],
+    "contact_phones": [
+      "+12125550144"
+    ],
+    "skills_list": [
+      {
+        "name": "Go",
+        "confidence": 0.95,
+        "sources": [
+          "recruiter_export.csv"
+        ]
+      },
+      {
+        "name": "Kubernetes",
+        "confidence": 0.95,
+        "sources": [
+          "recruiter_export.csv"
+        ]
+      },
+      {
+        "name": "GCP",
+        "confidence": 0.95,
+        "sources": [
+          "recruiter_export.csv"
+        ]
+      },
+      {
+        "name": "SQL",
+        "confidence": 0.95,
+        "sources": [
+          "recruiter_export.csv"
+        ]
+      },
+      {
+        "name": "Git",
+        "confidence": 0.95,
+        "sources": [
+          "recruiter_export.csv"
+        ]
+      }
+    ],
+    "work_history": [
+      {
+        "company": "Meta",
+        "title": "Engineering Manager",
+        "start": "2022-03",
+        "end": null,
+        "summary": "Recorded as current role in Recruiter export.. Managing infrastructure engineering team. Scaling distributed services."
+      },
+      {
+        "company": "Amazon",
+        "title": "Senior Software Engineer",
+        "start": "2018-06",
+        "end": "2022-02",
+        "summary": "Designed and implemented AWS DynamoDB backend components."
+      }
+    ],
+    "education_history": [
+      {
+        "institution": "Cornell University",
+        "degree": "M.S.",
+        "field": "Computer Science",
+        "end_year": 2018
+      }
+    ],
+    "location": {
+      "city": "New York",
+      "region": "NY",
+      "country": "US"
+    },
+    "social_links": {
+      "linkedin": "https://linkedin.com/in/bobjones",
+      "github": null,
+      "portfolio": null,
+      "other": []
+    },
+    "tagline": "Engineering Leader and Distributed Systems Architect",
+    "total_years_exp": 7.9,
+    "candidate_id": "97d9313c-abe8-5d34-9004-09ca383102d3",
+    "provenance": [
+      {
+        "field": "location",
+        "source": "recruiter_export.csv",
+        "method": "csv_column_mapping"
+      },
+      {
+        "field": "full_name",
+        "source": "recruiter_export.csv",
+        "method": "csv_column_mapping"
+      },
+      {
+        "field": "emails",
+        "source": "recruiter_export.csv",
+        "method": "csv_column_mapping"
+      },
+      {
+        "field": "phones",
+        "source": "recruiter_export.csv",
+        "method": "csv_column_mapping"
+      },
+      {
+        "field": "headline",
+        "source": "recruiter_export.csv",
+        "method": "csv_column_mapping"
+      },
+      {
+        "field": "links",
+        "source": "recruiter_export.csv",
+        "method": "csv_column_mapping"
+      },
+      {
+        "field": "experience",
+        "source": "recruiter_export.csv",
+        "method": "csv_column_mapping"
+      },
+      {
+        "field": "skills",
+        "source": "recruiter_export.csv",
+        "method": "csv_column_mapping"
+      },
+      {
+        "field": "full_name",
+        "source": "ats_data.json",
+        "method": "json_key_mapping (key: [0].first_name+last_name)"
+      },
+      {
+        "field": "emails",
+        "source": "ats_data.json",
+        "method": "json_key_mapping (key: [0].email_address)"
+      },
+      {
+        "field": "headline",
+        "source": "ats_data.json",
+        "method": "json_key_mapping (key: [0].tagline)"
+      },
+      {
+        "field": "experience",
+        "source": "ats_data.json",
+        "method": "json_key_mapping (key: [0].work_history)"
+      },
+      {
+        "field": "education",
+        "source": "ats_data.json",
+        "method": "json_key_mapping (key: [0].education_history)"
+      }
+    ],
+    "overall_confidence": 0.95
+  },
+  {
+    "name": "Charlie Brown",
+    "contact_emails": [
+      "charlie.brown@example.com"
+    ],
+    "contact_phones": [],
+    "skills_list": [
+      {
+        "name": "Agile",
+        "confidence": 0.95,
+        "sources": [
+          "recruiter_export.csv"
+        ]
+      },
+      {
+        "name": "Jira",
+        "confidence": 0.95,
+        "sources": [
+          "recruiter_export.csv"
+        ]
+      },
+      {
+        "name": "Product Strategy",
+        "confidence": 0.95,
+        "sources": [
+          "recruiter_export.csv"
+        ]
+      }
+    ],
+    "work_history": [
+      {
+        "company": "Netflix",
+        "title": "Product Manager",
+        "start": null,
+        "end": null,
+        "summary": "Recorded as current role in Recruiter export."
+      }
+    ],
+    "education_history": [],
+    "location": {
+      "city": "Los Angeles",
+      "region": null,
+      "country": "CA"
+    },
+    "social_links": {},
+    "tagline": "Product Manager at Netflix",
+    "total_years_exp": 0.0,
+    "candidate_id": "b94fbd3d-5c16-5dc0-b6cb-648618e9642b",
+    "provenance": [
+      {
+        "field": "location",
+        "source": "recruiter_export.csv",
+        "method": "csv_column_mapping"
+      },
+      {
+        "field": "full_name",
+        "source": "recruiter_export.csv",
+        "method": "csv_column_mapping"
+      },
+      {
+        "field": "emails",
+        "source": "recruiter_export.csv",
+        "method": "csv_column_mapping"
+      },
+      {
+        "field": "headline",
+        "source": "recruiter_export.csv",
+        "method": "csv_column_mapping"
+      },
+      {
+        "field": "experience",
+        "source": "recruiter_export.csv",
+        "method": "csv_column_mapping"
+      },
+      {
+        "field": "skills",
+        "source": "recruiter_export.csv",
+        "method": "csv_column_mapping"
+      }
+    ],
+    "overall_confidence": 0.95
+  },
+  {
+    "name": "Dan Miller",
+    "contact_emails": [
+      "dan.miller@example.com"
+    ],
+    "contact_phones": [
+      "+13125559876"
+    ],
+    "skills_list": [
+      {
+        "name": "Python",
+        "confidence": 0.95,
+        "sources": [
+          "ats_data.json"
+        ]
+      },
+      {
+        "name": "Pytorch",
+        "confidence": 0.95,
+        "sources": [
+          "ats_data.json"
+        ]
+      },
+      {
+        "name": "Machine Learning",
+        "confidence": 0.95,
+        "sources": [
+          "ats_data.json"
+        ]
+      },
+      {
+        "name": "Natural Language Processing",
+        "confidence": 0.95,
+        "sources": [
+          "ats_data.json"
+        ]
+      },
+      {
+        "name": "Git",
+        "confidence": 0.95,
+        "sources": [
+          "ats_data.json"
+        ]
+      }
+    ],
+    "work_history": [
+      {
+        "company": "OpenAI",
+        "title": "Research Scientist",
+        "start": "2023-01",
+        "end": null,
+        "summary": "Training large multimodal foundation models."
+      }
+    ],
+    "education_history": [],
+    "location": {
+      "city": "Chicago",
+      "region": null,
+      "country": "US"
+    },
+    "social_links": {},
+    "tagline": "Machine Learning Engineer",
+    "total_years_exp": 3.4,
+    "candidate_id": "9100d006-8f70-5ce5-8323-3873a9f7d047",
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "ats_data.json",
+        "method": "json_key_mapping (key: [1].first_name+last_name)"
+      },
+      {
+        "field": "emails",
+        "source": "ats_data.json",
+        "method": "json_key_mapping (key: [1].email_address)"
+      },
+      {
+        "field": "phones",
+        "source": "ats_data.json",
+        "method": "json_key_mapping (key: [1].telephone)"
+      },
+      {
+        "field": "location",
+        "source": "ats_data.json",
+        "method": "root_json_fields (key: [1].city,,country)"
+      },
+      {
+        "field": "headline",
+        "source": "ats_data.json",
+        "method": "json_key_mapping (key: [1].title)"
+      },
+      {
+        "field": "skills",
+        "source": "ats_data.json",
+        "method": "json_key_mapping (key: [1].skills)"
+      },
+      {
+        "field": "experience",
+        "source": "ats_data.json",
+        "method": "json_key_mapping (key: [1].jobs)"
+      }
+    ],
+    "overall_confidence": 0.95
+  },
+  {
+    "name": "John Doe",
+    "contact_emails": [
+      "john.doe@example.com"
+    ],
+    "contact_phones": [
+      "+12065558833"
+    ],
+    "skills_list": [
+      {
+        "name": "JavaScript",
+        "confidence": 0.65,
+        "sources": [
+          "recruiter_notes.txt"
+        ]
+      },
+      {
+        "name": "TypeScript",
+        "confidence": 0.65,
+        "sources": [
+          "recruiter_notes.txt"
+        ]
+      },
+      {
+        "name": "Node.js",
+        "confidence": 0.65,
+        "sources": [
+          "recruiter_notes.txt"
+        ]
+      },
+      {
+        "name": "Vue.js",
+        "confidence": 0.65,
+        "sources": [
+          "recruiter_notes.txt"
+        ]
+      },
+      {
+        "name": "CSS",
+        "confidence": 0.65,
+        "sources": [
+          "recruiter_notes.txt"
+        ]
+      },
+      {
+        "name": "SQL",
+        "confidence": 0.65,
+        "sources": [
+          "recruiter_notes.txt"
+        ]
+      }
+    ],
+    "work_history": [
+      {
+        "company": "Microsoft",
+        "title": "Software Engineer",
+        "start": "2022-05",
+        "end": null,
+        "summary": "Developed microservices and REST APIs using Node.js and TypeScript."
+      },
+      {
+        "company": "StartupX",
+        "title": "Junior Developer",
+        "start": "2020-06",
+        "end": "2022-04",
+        "summary": "Built web application frontends using VueJS and CSS."
+      }
+    ],
+    "education_history": [
+      {
+        "institution": "University of Washington",
+        "degree": "Bachelor",
+        "field": "Computer Science",
+        "end_year": 2020
+      }
+    ],
+    "location": {},
+    "social_links": {
+      "linkedin": "https://linkedin.com/in/johndoe",
+      "github": null,
+      "portfolio": null,
+      "other": []
+    },
+    "tagline": null,
+    "total_years_exp": 5.9,
+    "candidate_id": "1fcae1fc-9f3a-52a8-93ae-c455fb50bce0",
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "recruiter_notes.txt",
+        "method": "text_extraction (label_matching)"
+      },
+      {
+        "field": "emails",
+        "source": "recruiter_notes.txt",
+        "method": "regex_extraction"
+      },
+      {
+        "field": "phones",
+        "source": "recruiter_notes.txt",
+        "method": "regex_extraction"
+      },
+      {
+        "field": "links",
+        "source": "recruiter_notes.txt",
+        "method": "regex_extraction"
+      },
+      {
+        "field": "skills",
+        "source": "recruiter_notes.txt",
+        "method": "keyword_matching_heuristics"
+      },
+      {
+        "field": "experience",
+        "source": "recruiter_notes.txt",
+        "method": "section_parsing_heuristics"
+      },
+      {
+        "field": "education",
+        "source": "recruiter_notes.txt",
+        "method": "section_parsing_heuristics"
+      }
+    ],
+    "overall_confidence": 0.86
+  }
+]

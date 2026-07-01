@@ -1,0 +1,31 @@
+Candidate Name: Alice Smith
+Contact Information:
+Email: alice.smith@example.com
+Phone: +1 (415) 555-0199
+GitHub: https://github.com/alicesmith
+
+Recruiter Notes:
+Alice is a very strong backend developer. She currently works at Google as a Senior Software Engineer.
+She has been developing in Python and TypeScript for over 5 years.
+During the interview, she showcased deep familiarity with React, Docker, GCP, and Kubernetes.
+She has a Bachelor of Science in Electrical Engineering from Stanford University, graduated in 2019.
+
+--------------------------------------------------
+
+Candidate Name: John Doe
+Email: john.doe@example.com
+Phone: 206-555-8833
+LinkedIn: https://linkedin.com/in/johndoe
+
+Summary:
+Full Stack Developer with 4 years of experience.
+Specializes in JavaScript, Node.js, and SQL databases.
+
+Professional Experience:
+* Software Engineer at Microsoft (2022-05 to Present)
+  Developed microservices and REST APIs using Node.js and TypeScript.
+* Junior Developer at StartupX (2020-06 to 2022-04)
+  Built web application frontends using VueJS and CSS.
+
+Education:
+* University of Washington - Bachelor of Science in Computer Science, 2020

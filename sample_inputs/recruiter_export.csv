@@ -1,0 +1,4 @@
+Candidate Name,Email Address,Mobile Number,Current Company,Job Title,Location,Skills,LinkedIn Profile
+Alice Smith,alice.smith@example.com,415-555-0199,Google,Senior Software Engineer,"San Francisco, California, United States","Python, React, TypeScript, Docker",https://linkedin.com/in/alicesmith
+Bob Jones,bob.jones@example.com,212-555-0144,Meta,Engineering Manager,"New York, NY, USA","Go, Kubernetes, GCP, SQL, Git",https://linkedin.com/in/bobjones
+Charlie Brown,charlie.brown@example.com,,Netflix,Product Manager,"Los Angeles, CA","Agile, JIRA, Product Strategy",

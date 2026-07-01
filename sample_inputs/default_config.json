@@ -1,0 +1,18 @@
+{
+  "fields": {
+    "full_name": "name",
+    "emails": "contact_emails",
+    "phones": "contact_phones",
+    "skills": "skills_list",
+    "experience": "work_history",
+    "education": "education_history",
+    "location": "location",
+    "links": "social_links",
+    "headline": "tagline",
+    "years_experience": "total_years_exp",
+    "github_analysis": "github_profile_analysis"
+  },
+  "include_provenance": true,
+  "include_confidence": true,
+  "missing_value_handling": "null"
+}
